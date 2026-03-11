@@ -1,0 +1,28 @@
+body, html {
+    scrollbar-width: none;
+}
+
+.text-reboto {
+    font-family: "Roboto";
+}
+
+#checkButton {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px #4b42c7;
+    transition: 0.1s ease-in-out;
+    width: 80px;
+}
+
+#checkButton:active {
+    box-shadow: 0 2px #4b42c7;
+    transform: translateY(3px);
+}
+
+#inputValue {
+    width: 250px;
+    height: 70px;
+}
